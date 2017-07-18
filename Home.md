@@ -96,3 +96,10 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]
 
 End of login and pull.
+
+# Actions
+
+# Click on single reportTable:
+
+https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
+
