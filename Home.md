@@ -309,3 +309,88 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 Starts async calls to download all the interpretation item images one by one:
 Example: https://play.dhis2.org/android-previous1/api/charts/UlfTKWZWV4u/data.png?width=500&height=500
+
+
+# Add new dashboard
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+Starts async calls to download all the dashboard images one by one
+Examples
+
+https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]&filter=lastUpdated:gt:2017-07-18T22:24:23.021
+
+https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T22:24:23.021
+
+Method Post
+Url:  https://play.dhis2.org/android-previous1/api/dashboards/
+Body: 
+```
+{
+   "access":{
+      "delete":true,
+      "externalize":true,
+      "manage":true,
+      "read":true,
+      "update":true,
+      "write":true
+   },
+   "created":"2017-07-18T22:24:23",
+   "displayName":"ina dashboard",
+   "lastUpdated":"2017-07-18T22:24:23",
+   "name":"ina dashboard",
+   "id":null,
+   "dashboardItems":null
+}
+```
+
+Starts async calls to download all the dashboard images one by one in other thread, examples.
+
+https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK?fields=created,lastUpdated
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id 
+
+https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T22:24:29.908Z
+
