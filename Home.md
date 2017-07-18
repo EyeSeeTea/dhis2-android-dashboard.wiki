@@ -166,6 +166,7 @@ The images are reloaded when they are shown in the list
 
 
 # Sync button:
+# common_sync:
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
@@ -243,50 +244,7 @@ Starts async calls to download all images one by one in other thread:
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-https://play.dhis2.org/android-previous1/api/system/info/
-
-https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
-https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
-
-https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
- https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id%2Ccreated%2ClastUpdated%2Cname%2CdisplayName&filter=lastUpdated%3Agt%3A2017-07-18T21%3A52%3A39.300Z
-
- https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
- https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
- https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
-https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
- https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
-
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:52:39.300Z
-
-
-https://play.dhis2.org/android-previous1/api/system/info/
-
-https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
-
- https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:52:44.034Z
+[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
 
 Starts async calls to download all the interpretation item images one by one:
 
@@ -335,50 +293,74 @@ Starts async calls to download all the dashboard images one by one in other thre
 
 https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK?fields=created,lastUpdated
 
+[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+# Add dashboard item.
+
 https://play.dhis2.org/android-previous1/api/system/info/
 
- https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
+Starts async calls to download all the dashboard images one by one in other thread
 
-https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
- https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
+https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
 
-https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]&filter=lastUpdated:gt:2017-07-18T23:16:36.195
 
- https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
+https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T23:16:36.195
 
-https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
 
-https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
+Method post:
 
-https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK/items/content?type=CHART&id=LW0O27b7TdD
 
-https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
+body: 
 
-https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+""(empty) 
 
- https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
+https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK?fields=created,lastUpdated
 
-https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
 
- https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
+# Create interpretation:
 
-https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+https://play.dhis2.org/android-previous1/api/system/info/
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T23:17:24.422Z
 
- https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+Method Post:
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T22:24:25.287Z
+Url: https://play.dhis2.org/android-previous1/api/interpretations/chart/UlfTKWZWV4u
 
- https://play.dhis2.org/android-previous1/api/system/info/
+ https://play.dhis2.org/android-previous1/api/interpretations/jZOa6vEvdKI?fields=%5Bcreated%2ClastUpdated%5D
+Body:
+"The interpretation name"
 
- https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id 
 
-https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T22:24:29.908Z
+Starts async calls to download all the interpretation images one by one.
 
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
+
+# Delete dashboard item
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+Starts async calls to download all the dashboard images one by one.
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
+
+ https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]&filter=lastUpdated:gt:2017-07-18T23:17:18.062
+
+
+https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T23:17:18.062
+
+Method Remove:
+
+Url:  https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK/items/ntDcjU7MUya
+
+[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
 
 # Examples:
 
