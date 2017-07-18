@@ -117,14 +117,15 @@ End of login and pull.
 
 https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
 
-# When adds a interpetration comment:
+# Add interpretation comment:
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
 
-Post https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR/comments
 
+Method: Post
+Url: https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR/comments
 Body:
 ```
 The user comment.
@@ -132,3 +133,19 @@ The user comment.
 
 
 https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created,lastUpdated,comments[id,created,lastUpdated]
+
+
+#  Edit interpretation comment:
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:35:32.373Z
+
+Method: Put
+Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/comments/lqhxGfbsntb
+Body:
+```new comment ```
+
+
