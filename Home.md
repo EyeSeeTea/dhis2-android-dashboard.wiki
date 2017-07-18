@@ -86,17 +86,7 @@ https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,cr
 
 Starts async calls to download all the dashboard images one by one in other thread
 Only one call by dashboard item.
-Example of chart:
-
-https://play.dhis2.org/android-previous1/api/charts/CNkMibmx1Zr/data.png?width=480&height=320
-
-Example of Map:
-
-https://play.dhis2.org/android-previous1/api/maps/Juj0mETi7L2/data.png?width=480&height=320
-
-Example of EventChart:
-
-https://play.dhis2.org/android-previous1/api/eventCharts/lUhwbwHKnSe/data.png?width=480&height=320
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
 
 Interpretations: 
@@ -169,11 +159,9 @@ Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/co
 
 
 #  Edit Images size in settings:
-The images are reloaded when they are shown in the list
+The images are reloaded when they are shown in the list 
 
-Example:
-
-https://play.dhis2.org/android-previous1/api/charts/AVZpYsdG44G/data.png?width=500&height=500
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
 
 
@@ -220,17 +208,8 @@ https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,cr
 
 Starts async calls to download all the dashboard images one by one in other thread:
 
-Example of chart:
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-https://play.dhis2.org/android-previous1/api/charts/CNkMibmx1Zr/data.png?width=480&height=320
-
-Example of Map:
-
-https://play.dhis2.org/android-previous1/api/maps/Juj0mETi7L2/data.png?width=480&height=320
-
-Example of EventChart:
-
-https://play.dhis2.org/android-previous1/api/eventCharts/lUhwbwHKnSe/data.png?width=480&height=320
 
 Starts interpretation pull:
 
@@ -242,7 +221,8 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 
 Download all the interpretation items again:
-https://play.dhis2.org/android-previous1/api/charts/UlfTKWZWV4u/data.png?width=500&height=500
+
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
 
 
@@ -260,7 +240,8 @@ Method: Delete
 URL: https://play.dhis2.org/android-previous1/api/dashboards/nghVC4wtyzi
 
 Starts async calls to download all images one by one in other thread:
-Example query by image: https://play.dhis2.org/android-previous1/api/maps/voX07ulo2Bq/data.png?width=500&height=500
+
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
@@ -308,15 +289,19 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
  https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:52:44.034Z
 
 Starts async calls to download all the interpretation item images one by one:
-Example: https://play.dhis2.org/android-previous1/api/charts/UlfTKWZWV4u/data.png?width=500&height=500
+
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
 
 # Add new dashboard
 
  https://play.dhis2.org/android-previous1/api/system/info/
 
-Starts async calls to download all the dashboard images one by one
-[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki/Home/#Examples)
+Starts async calls to download all the dashboard images one by one.
+
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
+
+
 
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
 
