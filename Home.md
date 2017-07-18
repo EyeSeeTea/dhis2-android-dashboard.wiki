@@ -13,52 +13,86 @@ https://play.dhis2.org/android-previous1/api/system/info/
 # First pull (starts after the login):
 
 Dashboards:
+
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
+
 
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]
 
+
 https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape
 
+
 https://play.dhis2.org/android-previous1/api/system/info/
-https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
+
+
+https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName
 
+
 https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
 
 https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
+
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
+
+
 
 At this point starts the pull of images:
+
 Example of chart:
+
 https://play.dhis2.org/android-previous1/api/charts/CNkMibmx1Zr/data.png?width=480&height=320
+
 Example of Map:
+
 https://play.dhis2.org/android-previous1/api/maps/Juj0mETi7L2/data.png?width=480&height=320
+
 Example of EventChart:
+
 https://play.dhis2.org/android-previous1/api/eventCharts/lUhwbwHKnSe/data.png?width=480&height=320
 
+
 https://play.dhis2.org/android-previous1/api/system/info/
+
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
+
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]
 
 End of login and pull.
