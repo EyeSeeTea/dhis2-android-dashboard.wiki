@@ -86,7 +86,7 @@ https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,cr
 
 
 At this point starts the pull of all the chart, map, eventchart... images:
-
+Only one call by dashboard item.
 Example of chart:
 
 https://play.dhis2.org/android-previous1/api/charts/CNkMibmx1Zr/data.png?width=480&height=320
@@ -144,8 +144,71 @@ https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:35:32.373Z
 
 Method: Put
+
 Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/comments/lqhxGfbsntb
+
 Body:
+
 ```new comment ```
 
+ https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD?fields=[created,lastUpdated]
 
+# Delete interpretation comment
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
+
+ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:36:05.952Z
+
+
+Method DELETE
+Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/comments/lqhxGfbsntb
+
+
+ https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD?fields=[created,lastUpdated]
+
+
+#  Edit Images size in settings:
+The images are reloaded when they are shown in the list
+
+Example:
+
+https://play.dhis2.org/android-previous1/api/charts/AVZpYsdG44G/data.png?width=500&height=500
+
+
+
+# Sync button:
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+
+https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+
+ https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z 
+
+https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
+
+ https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+
+ https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
+
+ https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+
+https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
+
+ https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+ 
+
+https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
+
+ https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName&filter=lastUpdated:gt:2017-07-18T21:24:50.446Z
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
