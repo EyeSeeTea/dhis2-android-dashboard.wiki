@@ -111,7 +111,7 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 Post https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR/comments
 json:
-`{
+```{
    "interpretations":[
       {
          "created":"2017-10-12T13:40:53.940",
@@ -326,7 +326,7 @@ json:
       }
    ]
 }
-`
+```
 
 
 https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created%2ClastUpdated%2Ccomments%5Bid%2Ccreated%2ClastUpdated%5D
