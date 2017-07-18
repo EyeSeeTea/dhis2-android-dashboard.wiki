@@ -23,6 +23,8 @@ https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,c
 https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape
 
 
+Charts: 
+
 https://play.dhis2.org/android-previous1/api/system/info/
 
 https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
@@ -32,49 +34,58 @@ https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/charts?paging=false&fields=id,created,lastUpdated,name,displayName
 
+EventCharts:
 
 https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/eventCharts?paging=false&fields=id,created,lastUpdated,name,displayName
 
+Maps:
 
 https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/maps?paging=false&fields=id,created,lastUpdated,name,displayName
 
+ReportTables:
 
 https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/reportTables?paging=false&fields=id,created,lastUpdated,name,displayName
+
+EventReports:
 
 
 https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/eventReports?paging=false&fields=id,created,lastUpdated,name,displayName
 
+Users:
 
 https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/users?paging=false&fields=id,created,lastUpdated,name,displayName
 
+Reports:
 
 https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/reports?paging=false&fields=id,created,lastUpdated,name,displayName
 
+Documents (this block is executed two times):
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
+
+https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
+
+Second time:
 
 https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
 
 https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
 
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id
 
-https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,created,lastUpdated,name,displayName
-
-
-
-At this point starts the pull of images:
+At this point starts the pull of all the chart, map, eventchart... images:
 
 Example of chart:
 
@@ -89,6 +100,9 @@ Example of EventChart:
 https://play.dhis2.org/android-previous1/api/eventCharts/lUhwbwHKnSe/data.png?width=480&height=320
 
 
+Interpretations: 
+
+
 https://play.dhis2.org/android-previous1/api/system/info/
 
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
@@ -97,21 +111,23 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 End of login and pull.
 
-# Actions
+## Actions
 
 # Click on single reportTable:
 
 https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
 
-# Add interpetration comment:
+# When adds a interpetration comment:
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
 
 Post https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR/comments
-json:
-```{
+
+Body:
+```
+{
    "interpretations":[
       {
          "created":"2017-10-12T13:40:53.940",
@@ -329,4 +345,4 @@ json:
 ```
 
 
-https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created%2ClastUpdated%2Ccomments%5Bid%2Ccreated%2ClastUpdated%5D
+https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created,lastUpdated,comments[id,created,lastUpdated]
