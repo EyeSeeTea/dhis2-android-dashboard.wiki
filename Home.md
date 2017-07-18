@@ -316,7 +316,7 @@ Example: https://play.dhis2.org/android-previous1/api/charts/UlfTKWZWV4u/data.pn
  https://play.dhis2.org/android-previous1/api/system/info/
 
 Starts async calls to download all the dashboard images one by one
-Examples
+[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki/Home/#Examples)
 
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
 
@@ -394,3 +394,17 @@ https://play.dhis2.org/android-previous1/api/documents?paging=false&fields=id,cr
 
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T22:24:29.908Z
 
+
+# Examples:
+
+Example of chart:
+
+https://play.dhis2.org/android-previous1/api/charts/CNkMibmx1Zr/data.png?width=480&height=320
+
+Example of Map:
+
+https://play.dhis2.org/android-previous1/api/maps/Juj0mETi7L2/data.png?width=480&height=320
+
+Example of EventChart:
+
+https://play.dhis2.org/android-previous1/api/eventCharts/lUhwbwHKnSe/data.png?width=480&height=320
