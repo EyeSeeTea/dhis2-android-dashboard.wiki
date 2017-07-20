@@ -7,15 +7,16 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
-[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-</dd>
+  </dd>
+  <dd>2. Pull calls
 
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-  <dd>2. Pull calls</dd>
+  </dd>
 </dl>
 
-[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 <dl>
   <dt>Actions</dt>
   <dd>1. User login call</dd>
