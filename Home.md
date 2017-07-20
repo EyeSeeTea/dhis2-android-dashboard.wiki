@@ -212,9 +212,11 @@ https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,c
 https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T22:24:23.021
 
 Method Post
+
 Url:  https://play.dhis2.org/android-previous1/api/dashboards/
+
 Body: 
-```
+```json-object
 {
    "access":{
       "delete":true,
