@@ -100,11 +100,15 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 End of login and pull.
 
+___
+
 ## Actions
 
 # Click on single reportTable:
 
 https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
+
+___
 
 # Add interpretation comment:
 
@@ -126,6 +130,7 @@ The user comment.
 
 https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created,lastUpdated,comments[id,created,lastUpdated]
 
+___
 
 #  Edit interpretation comment:
 
@@ -145,6 +150,8 @@ Body:
 
  https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD?fields=[created,lastUpdated]
 
+___
+
 # Delete interpretation comment
 
  https://play.dhis2.org/android-previous1/api/system/info/
@@ -161,15 +168,23 @@ Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/co
 
  https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD?fields=[created,lastUpdated]
 
+___
+
 
 #  Edit Images size in settings:
-The images are reloaded when they are shown in the list 
+All the images are reloaded when they are shown in the list 
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-# Sync button:
+___
 
-[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+# Sync button:
+ 
+Continue with this calls: [Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+___
+
 
 # Delete dashboard:
 
@@ -188,11 +203,13 @@ Starts async calls to download all images one by one in other thread:
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+Continue with this calls: [Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
 
 Starts async calls to download all the interpretation item images one by one:
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
+
+___
 
 
 # Add new dashboard
@@ -239,7 +256,9 @@ Starts async calls to download all the dashboard images one by one in other thre
 
 https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK?fields=created,lastUpdated
 
-[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+Continue with this calls: [Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+___
 
 # Add dashboard item.
 
@@ -266,6 +285,8 @@ body:
 
 https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK?fields=created,lastUpdated
 
+___
+
 
 # Create interpretation:
 
@@ -288,6 +309,9 @@ Starts async calls to download all the interpretation images one by one.
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
+___
+
+
 # Delete dashboard item
 
 https://play.dhis2.org/android-previous1/api/system/info/
@@ -306,10 +330,15 @@ Method Remove:
 
 Url:  https://play.dhis2.org/android-previous1/api/dashboards/rQpUcIduvRK/items/ntDcjU7MUya
 
-[Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+Continue with this calls: [Common sync calls](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#common_sync)
+
+___
 
 
 # common_sync:
+
+In these calls you need change the last date  "2017-07-18T21:24:50.446Z" with the lastUpdated time
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
@@ -368,7 +397,7 @@ Download all the interpretation items again:
 
 [Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 
-
+___
 
 # Examples:
 
