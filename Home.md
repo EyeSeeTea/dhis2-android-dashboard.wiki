@@ -5,7 +5,7 @@ Here we will describe the API calls the app is doing against the server
 # Index
 <dl>
   <dt>Login</dt>
-  <dd>1. User login call. [link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login)</dd>
+  <dd>1. User login call. [link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login)</dd>[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
   <dd>2. Pull calls</dd>
 </dl>
 <dl>
