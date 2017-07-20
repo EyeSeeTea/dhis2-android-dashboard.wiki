@@ -2,11 +2,10 @@
 # API benchmark
 Here we will describe the API calls the app is doing against the server
 
-[Examples](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#examples)
 # Index
 <dl>
   <dt>Login</dt>
-  <dd>1. User login call. [link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login)</dd>
+  <dd>User login call. [link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login)</dd>
 </d1>
 <d1>
 <dt></dt>
