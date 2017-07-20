@@ -19,8 +19,61 @@ Here we will describe the API calls the app is doing against the server
 
 <dl>
   <dt>Actions</dt>
-  <dd>1. User login call</dd>
-  <dd>2. Pull calls</dd>
+  <dd>* Open report table
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Add interpretation comment
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Edit interpretation comment
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Delete interpretation comment
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Edit images size setting
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Click on sync button
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Delete Dashboard
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Add new Dashboard
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Add Dashboard item
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Create interpretation
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
+  <dd>* Delete dashboard item
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+
+</dd>
 </dl>
 
 
