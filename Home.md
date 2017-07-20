@@ -2,15 +2,27 @@
 # API benchmark
 Here we will describe the API calls the app is doing against the server
 
+# Index
+<dl>
+  <dt>Login</dt>
+  <dd>1. User login call. (link)[https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login]</dd>
+  <dd>2. Pull calls</dd>
+</dl>
+<dl>
+  <dt>Actions</dt>
+  <dd>1. User login call</dd>
+  <dd>2. Pull calls</dd>
+</dl>
+
+
 
 # Login:
 
 https://play.dhis2.org/android-previous1/api/me/?fields=id,created,lastUpdated,name,displayName,firstName,surname,gender,birthday,introduction,education,employer,interests,jobTitle,languages,email,phoneNumber,organisationUnits[id]
 
-https://play.dhis2.org/android-previous1/api/system/info/
-
-
 # First pull (starts after the login):
+
+https://play.dhis2.org/android-previous1/api/system/info/
 
 Dashboards:
 
