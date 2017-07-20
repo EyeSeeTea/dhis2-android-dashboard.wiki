@@ -21,57 +21,57 @@ Here we will describe the API calls the app is doing against the server
   <dt>Actions</dt>
   <dd>* Open report table
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#click-on-single-reporttable)
 
 </dd>
   <dd>* Add interpretation comment
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-interpretation-comment)
 
 </dd>
   <dd>* Edit interpretation comment
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#edit-interpretation-comment)
 
 </dd>
   <dd>* Delete interpretation comment
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-interpretation-comment)
 
 </dd>
   <dd>* Edit images size setting
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#edit-images-size-in-settings)
 
 </dd>
   <dd>* Click on sync button
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#sync-button)
 
 </dd>
   <dd>* Delete Dashboard
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-dashboard)
 
 </dd>
   <dd>* Add new Dashboard
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-new-dashboard)
 
 </dd>
   <dd>* Add Dashboard item
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-dashboard-item)
 
 </dd>
   <dd>* Create interpretation
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#create-interpretation)
 
 </dd>
   <dd>* Delete dashboard item
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-dashboard-item)
 
 </dd>
 </dl>
