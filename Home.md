@@ -180,6 +180,8 @@ ___
 
 # Click on single reportTable:
 
+Example reportTable uid: xIWpSo5jjT1 
+
 https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
 
 ___
@@ -193,6 +195,8 @@ https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&field
 
 Method: Post
 
+Example interpretation uid: BR11Oy1Q4yR
+
 Url: https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR/comments
 
 Body:
@@ -200,6 +204,8 @@ Body:
 ```
 The user comment.
 ```
+
+Example interpretation uid: BR11Oy1Q4yR
 
 
 https://play.dhis2.org/android-previous1/api/interpretations/BR11Oy1Q4yR?fields=created,lastUpdated,comments[id,created,lastUpdated]
@@ -212,7 +218,14 @@ ___
 
  https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
 
+Example last updated: 2017-07-18T21:35:32.373Z
+
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:35:32.373Z
+
+Example interpretation uid: jGZx0tKq3VD
+
+
+Example comment uid: lqhxGfbsntb
 
 Method: Put
 
@@ -232,9 +245,15 @@ ___
 
 https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id
 
+
+Example last updated: 2017-07-18T21:36:05.952Z
+
  https://play.dhis2.org/android-previous1/api/interpretations/?paging=false&fields=id,created,lastUpdated,name,displayName,access,text,type,chart[id,created,lastUpdated,name,displayName,access],map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],user[id,created,lastUpdated,name,displayName,access],dataSet[id,created,lastUpdated,name,displayName,access],period[id,created,lastUpdated,name,displayName,access],organisationUnit[id,created,lastUpdated,name,displayName,access],comments[id,created,lastUpdated,name,displayName,access,user[id,created,lastUpdated,name,displayName,access],text]&filter=lastUpdated:gt:2017-07-18T21:36:05.952Z
 
 
+Example interpretation uid: jGZx0tKq3VD
+ 
+Example last updated: 2017-07-18T21:36:05.952Z
 Method DELETE
 
 Url: https://play.dhis2.org/android-previous1/api/interpretations/jGZx0tKq3VD/comments/lqhxGfbsntb
@@ -266,9 +285,13 @@ ___
 
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
 
+Example last updated: 2017-07-18T21:52:36.965
+
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]&filter=lastUpdated:gt:2017-07-18T21:52:36.965
 
  https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T21:52:36.965
+
+Example dashboard uid: nghVC4wtyzi
 
 Method: Delete
 URL: https://play.dhis2.org/android-previous1/api/dashboards/nghVC4wtyzi
@@ -298,6 +321,7 @@ Starts async calls to download all the dashboard images one by one.
 
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id
 
+Example dashboard uid: nghVC4wtyzi
 https://play.dhis2.org/android-previous1/api/dashboards?paging=false&fields=id,created,lastUpdated,name,displayName,access,dashboardItems[id,created,lastUpdated,name,displayName,access,type,shape,messages,chart[id,created,lastUpdated,name,displayName,access],eventChart[id,created,lastUpdated,name,displayName,access]map[id,created,lastUpdated,name,displayName,access],reportTable[id,created,lastUpdated,name,displayName,access],eventReport[id,created,lastUpdated,name,displayName,access],users[id,created,lastUpdated,name,displayName,access],reports[id,created,lastUpdated,name,displayName,access],resources[id,created,lastUpdated,name,displayName,access]]&filter=lastUpdated:gt:2017-07-18T22:24:23.021
 
 https://play.dhis2.org/android-previous1/api/dashboardItems?paging=false&fields=id,created,lastUpdated,shape&filter=lastUpdated:gt:2017-07-18T22:24:23.021
