@@ -19,7 +19,7 @@ Here we will describe the API calls the app is doing against the server
  Blocking level: Priority Low, but user is totally blocked as expected, Fast.
 
  - The user needs the server response to login again if the credentials was wrong, or to continue with the next step(pull) before use the app.
- -With a very poor conexion, the pull of programs have timeout exceptions and the app dashboards and interpretations are empty.
+ -With a very poor conexion, the pull has timeout exceptions downloading programs and the app dashboards and interpretations could be empty.
 
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
