@@ -7,10 +7,20 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
+  Blocking level: Priority Low, but user is totally blocked as expected, Fast.
+
+ - The user needs the server response to login again if the credentials was wrong, or to continue with the next step(pull) before use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#login)
 
   </dd>
   <dd>2. Pull calls
+
+ Blocking level: Priority Low, but user is totally blocked as expected, Fast.
+
+ - The user needs the server response to login again if the credentials was wrong, or to continue with the next step(pull) before use the app.
+ -With a very poor conexion, the pull of programs have timeout exceptions and the app dashboards and interpretations are empty.
+
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#first-pull-starts-after-the-login)
 
@@ -21,45 +31,81 @@ Here we will describe the API calls the app is doing against the server
   <dt>Actions</dt>
   <dd>* Open report table
 
+   Blocking level: Medium, Fast.
+
+   The app show a progress bar in blank fragment.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#click-on-single-reporttable)
 
 </dd>
   <dd>* Add interpretation comment
+
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update interpretations until sync finish.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-interpretation-comment)
 
 </dd>
   <dd>* Edit interpretation comment
 
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update interpretations until sync finish.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#edit-interpretation-comment)
 
 </dd>
   <dd>* Delete interpretation comment
+
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update interpretations until sync finish.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-interpretation-comment)
 
 </dd>
   <dd>* Edit images size setting
 
+   Blocking level: Low, Slow.
+
+   The app reloads all the images. The user needs wait if wants see some map but can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#edit-images-size-in-settings)
 
 </dd>
   <dd>* Click on sync button
+
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update dashboard until sync finish.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#sync-button)
 
 </dd>
   <dd>* Delete Dashboard
 
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update dashboard until sync finish.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-dashboard)
 
 </dd>
   <dd>* Add new Dashboard
 
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update dashboard until sync finish.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-new-dashboard)
 
 </dd>
   <dd>* Add Dashboard item
+
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update dashboard until sync finish.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#add-dashboard-item)
 
@@ -70,6 +116,10 @@ Here we will describe the API calls the app is doing against the server
 
 </dd>
   <dd>* Delete dashboard item
+
+   Blocking level: Low, Fast.
+
+   The app show a progressbar. The user can't update dashboard until sync finish.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-dashboard/wiki#delete-dashboard-item)
 
